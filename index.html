@@ -7,6 +7,12 @@
 	<link rel="stylesheet" href="style.css">
 </head>
 <body>
+	<script>
+		document.addEventListener('click', () => {
+			document.querySelector('html').requestFullscreen();
+			screen.orientation.lock('landscape');
+		});
+	</script>
 	<main>
 		<h1>Leave a tip?</h1><br>
 		<div class="break"></div>
